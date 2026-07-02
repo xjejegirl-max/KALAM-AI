@@ -1,0 +1,6 @@
+# Menyembunyikan konfigurasi lokal dan kunci API
+.env
+
+# Menyembunyikan folder cache Python
+__pycache__/
+*.pyc
